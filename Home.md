@@ -6,7 +6,7 @@
 * To improve it by trying not to repeat pieces of code.
 * To add things of my own to make it more personal and interesting, not just for me coding it, but for whoever might be playing the game.
 
-### How I Went About It
+## How I Went About It
 
 * First I watched the full video several times.
 * I wrote the HTML and CSS which I was comfortable doing and changed the look of the game.
@@ -111,22 +111,8 @@ In oder to play index 1 we just need to increment `numberOfFlashes` so we add `n
 
 ```javascript
  if (computerTurn) { 
-            if (computerSequence[numberOfFlashes] === 1) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 2) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 3) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 4) {
-                playAudio();
-                flashColour();
-            }
+           ... 
+           
            numberOfFlashes ++;
     }
 ```
@@ -136,30 +122,15 @@ Two things here first. We need to make sure the buttons are activated one by one
 ```javascript
 if (computerTurn) { 
         setTimeout(() => {
-            if (computerSequence[numberOfFlashes] === 1) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 2) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 3) {
-                playAudio();
-                flashColour();
-            }
-            if (computerSequence[numberOfFlashes] === 4) {
-                playAudio();
-                flashColour();
-            }
-            numberOfFlashes ++;
+            ...
+           
         }, 200);
     }
 ```
 
 Second, we need a function that repeats this code, so that as `numberOfFlashes` increments the code above runs again.
 
-For that, we first put the code inside a function, which we're gonna call `gameTurn` and I will explain why it's called that in a minute:
+For that, we first put the code inside a function, which we're gonna call `gameTurn`:
 
 ```javascript
 const gameTurn = () => {
