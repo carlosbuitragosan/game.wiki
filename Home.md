@@ -1,4 +1,4 @@
-### To code this game I tried to make sure: 
+ To code this game I tried to make sure: 
 
 * Never to copy-paste.
 * Change the name of variables to to better match their roll in the application.
